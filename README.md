@@ -1,4 +1,4 @@
-# 💎 Crystal People (Lite)
+# 💎 [Crystal People (Lite)](https://crystal-group.netlify.app/)
 
 A complete, working prototype of an **internal monthly performance check-in tool** for a team of 20 employees.
 React + TypeScript + Vite + Tailwind CSS v4 · **Supabase** database · **Groq** AI (`llama-3.3-70b-versatile`).
